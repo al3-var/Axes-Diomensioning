@@ -1,1 +1,2 @@
 # Axes-Diomensioning
+The code is not optimized so depending of the lenght of each shaft it could take a little longer. For now is only in spanish, however, isn't coplicated to understand using a translator, and be careful reading the comments for the different options for each function and also for the unit system (SI or English). For the fatigue section is required to have the graph of Kt and Kts. Use at your own discretion, could contain errors.
